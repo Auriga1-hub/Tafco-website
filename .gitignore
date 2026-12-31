@@ -1,0 +1,34 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*.swo
+*~
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.code-workspace
+
+# Node.js (if you add npm packages later)
+node_modules/
+package-lock.json
+npm-debug.log
+
+# Build/Deployment files
+dist/
+build/
+
+# OS/System files
+Thumbs.db
+*.log
+
+# Temporary files
+temp/
+tmp/
+*.tmp
